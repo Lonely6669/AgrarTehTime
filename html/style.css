@@ -1,0 +1,68 @@
+
+    body {
+        margin: 0;
+        padding: 0;
+
+        /* Добавляем желтую рамку по всему краю */
+        border: 15px dashed #FFD700; /* пунктирная желтая рамка */
+        border-radius: 10px; /* скругление углов рамки */
+
+        /* Можно добавить тень для эффекта "поднимающейся" рамки */
+        box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+
+        /* Остальные стили */
+        background-color: #d0f0c0; /* пастельно-зеленый цвет */
+        font-family: Arial, sans-serif;
+    }
+
+    /* Название сайта, размещенное в начале страницы */
+    header {
+        padding: 20px;
+        background-color: rgba(255, 255, 255, 0.6); /* полупрозрачный фон для читаемости */
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    /* Стили для основного содержимого */
+    main {
+        padding: 20px;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.6;
+        font-size: 18px;
+    }
+
+    /* Стили для изображения, чтобы оно было адаптивным */
+    .main-image {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin-top: 20px;
+        border-radius: 8px; /* опционально: скругление углов */
+    }
+    
+.sidebar-buttons .button {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #FFD700;
+  text-decoration: none;
+  color: black;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  margin-bottom: 8px;
+  width: max-content;
+  cursor: pointer;
+}
+
+.sidebar-buttons .button:hover {
+  background-color: #FFC107;
+}
+
+.sidebar-buttons .button:active {
+  background-color: #FFA000;
+}
+    
+
+
+

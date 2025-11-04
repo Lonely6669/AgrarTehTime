@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Временная лента ГБПОУ Иркутского аграрного техникума. 1923 год.</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #d0f0c0; /* пастельно-зеленый цвет */
+            font-family: Arial, sans-serif;
+            position: relative; /* для абсолютного позиционирования вложенных элементов */
+        }
+
+        /* Название сайта, размещенное в начале страницы */
+        header {
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.6); /* полупрозрачный фон для читаемости */
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Стили для основного содержимого */
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        /* Стили для изображения, чтобы оно было адаптивным */
+        .main-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 8px; /* опционально: скругление углов */
+        }
+
+        /* Стили для маленького фото в уголке */
+        .corner-photo {
+            position: absolute; /* точное позиционирование */
+            top: 10px;          /* отступ сверху */
+            right: 10px;        /* отступ справа */
+            width: 50px;        /* размер маленького фото */
+            height: auto;
+            border-radius: 4px; /* скругление кантов */
+            border: 2px solid #FFD700; /* рамка по желанию */
+            box-shadow: 0 0 5px rgba(0,0,0,0.3); /* легкая тень для объема */
+            cursor: pointer;    /* курсор при наведении */
+            z-index: 10;        /* чтобы было поверх всего */
+        }
+        /* Стиль для контейнера с кнопками */
+  .sidebar-buttons {
+    position: fixed; /* фиксированное положение относительно окна */
+    top: 50px;       /* отступ сверху */
+    left: 10px;     /* отступ слева */
+    display: flex;   /* использовать flex-контейнер */
+    flex-direction: column; /* размещать элементы в колонку (вертикально) */
+    gap: 8px;        /* промежутки между кнопками */
+    z-index: 20;     /* поверх других элементов */
+  }
+
+  /* Стиль для кнопок */
+  .sidebar-buttons button {
+    background-color: #FFD700; /* желтый фон */
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+  }
+
+  /* Стиль при наведении на кнопку */
+  .sidebar-buttons button:hover {
+    background-color: #FFC107; /* чуть темнее */
+  }
+    </style>
+</head>
+<body>
+   
+    <!-- Маленькое фото в уголке -->
+    <a href="http://www.irkagrarteh.ru/" target="_blank" rel="noopener noreferrer">
+    <img src="https://wowprofi.ru/src/Frontend/Files/MediaLibrary/07/irkutsk-agrar-texnikum.jpg" class="corner-photo" alt="Маленькое фото" />
+    </a>
+<style>
+  .sidebar-buttons .button {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #FFD700;
+    text-decoration: none;
+    color: black;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    margin-bottom: 8px;
+    width: max-content;
+    cursor: pointer;
+  }
+
+  .sidebar-buttons .button:hover {
+    background-color: #FFC107;
+  }
+
+  .sidebar-buttons .button:active {
+    background-color: #FFA000;
+  }
+</style>
+
+<div class="sidebar-buttons">
+    <a href="file:///C:/Users/лина/html/1898.html" class="button">1898 год</a>
+    <a href="file:///C:/Users/лина/html/1899.html" class="button">1899 год</a>
+    <a href="file:///C:/Users/лина/html/1931.html" class="button">1931 год</a>
+    <a href="file:///C:/Users/лина/html/1949.html" class="button">1949 год</a>
+    <a href="file:///C:/Users/лина/html/1951.html" class="button">1951 год</a>
+    <a href="file:///C:/Users/лина/html/1957.html" class="button">1957 год</a>
+    <a href="file:///C:/Users/лина/html/1969.html" class="button">1969 год</a>
+    <a href="file:///C:/Users/лина/html/1987.html" class="button">1987 год</a>
+    <a href="file:///C:/Users/лина/html/1989.html" class="button">1989 год</a>
+    <a href="file:///C:/Users/лина/html/2000.html" class="button">2000 год</a>
+    <a href="file:///C:/Users/лина/html/2002.html" class="button">2002 год</a>
+    <a href="file:///C:/Users/лина/html/2009.html" class="button">2009 год</a>
+</div>
+    
+
+    <header>
+        Временная лента ГБПОУ Иркутского аграрного техникума. 1923 год.
+    </header>
+
+    <main>
+        <p>Иркутский с/х техникум, согласно постановления президиума от 1923г. переведен 21 апреля 1923 года из с. Жердовка Иркутской губернии и уезда в г. Иркутск и размещен в здании бывшего Иркутского женского Епархиального училища - 3-х этажное здание по ул. Знаменской, а также Монастырского корпуса Князе-Владимирского монастыря, муниципализированных постройках и дач, принадлежавшим разным лицам, расположенных в этом же районе -  ул.Знаменская (теперь Рабочего штаба)</p>
+        <p>При техникуме есть хозяйство в виде коровника, а также земельный участок площадью примерно 60 десятин (около 6 гектаров). На реке Кая, в 8 верстах (примерно 8,5 километров) от техникума, расположен хутор площадью 70 десятин (около 7 гектаров): из них под пахотными землями — 34 десятины (около 3,4 гектара), под сенокосами — 5 десятин (0,5 гектара), под огородами — 5 десятин (0,5 гектара), и машинным двором — 1 десятину (0,1 гектара). Владения в селе Жердовка остались за техникумом. Общее площадь всех владений — около 424,5 десятин (примерно 42,45 гектаров). Из них под пахотными землями — 112 десятин (11,2 гектаров), лугов — 40 десятин (4 гектара), и пасек — 47 десятин (4,7 гектаров).</p> 
+        <p>Выписка из протокола совещания при губернском зем.отделе, управы ( 2.04.1923г.) О переводе из Жердовки с/х техникума в г. Иркутске и слияния с ним Тулуновского с/х техникума.   После перевода в город Иркутск в 1923г. техникум находится в ведении министерства земледелия и гос. имуществ по департаменту земледелия.</p>
+        
+    <img src="photo_2025-жардеевка.jpg." width="750" height="400" alt="Фото Жердовки" />
+
+        <p>(Первое здание в селе Жердовка)</p>
+    </main>
+</body>
+</html>
